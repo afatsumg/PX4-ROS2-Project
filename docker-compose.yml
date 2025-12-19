@@ -1,0 +1,12 @@
+services:
+  ros2:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: ros2_uav
+    volumes:
+      - ./ros2_ws:/ros2_ws
+    tty: true
+    stdin_open: true
+    network_mode: host
+    command: bash
